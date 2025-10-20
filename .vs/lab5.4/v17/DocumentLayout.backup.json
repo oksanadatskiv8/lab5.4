@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Student\\lab5.4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F304D0A9-5345-8AD6-D086-3882A999476D}|UnitTest5.4\\UnitTest5.4.vcxproj|C:\\Student\\lab5.4\\UnitTest5.4\\UnitTest5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{F304D0A9-5345-8AD6-D086-3882A999476D}|UnitTest5.4\\UnitTest5.4.vcxproj|solutionrelative:UnitTest5.4\\UnitTest5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15A24AF3-C24E-435F-84A3-E5F9C234A3E4}|lab5.4\\lab5.4.vcxproj|C:\\Student\\lab5.4\\lab5.4\\lab5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{15A24AF3-C24E-435F-84A3-E5F9C234A3E4}|lab5.4\\lab5.4.vcxproj|solutionrelative:lab5.4\\lab5.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest5.4.cpp",
+              "DocumentMoniker": "C:\\Student\\lab5.4\\UnitTest5.4\\UnitTest5.4.cpp",
+              "RelativeDocumentMoniker": "UnitTest5.4\\UnitTest5.4.cpp",
+              "ToolTip": "C:\\Student\\lab5.4\\UnitTest5.4\\UnitTest5.4.cpp",
+              "RelativeToolTip": "UnitTest5.4\\UnitTest5.4.cpp",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAiwC8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-20T08:25:31.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "lab5.4.cpp",
+              "DocumentMoniker": "C:\\Student\\lab5.4\\lab5.4\\lab5.4.cpp",
+              "RelativeDocumentMoniker": "lab5.4\\lab5.4.cpp",
+              "ToolTip": "C:\\Student\\lab5.4\\lab5.4\\lab5.4.cpp",
+              "RelativeToolTip": "lab5.4\\lab5.4.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-18T12:18:35.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
